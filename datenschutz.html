@@ -13,7 +13,7 @@
     <a href="index.html"><img src="icon.png" alt="Rezeptkiste"></a>
     <div><h1>Datenschutz&shy;erklärung</h1><div class="lead">für die App Rezeptkiste (iPhone und Apple Watch)</div></div>
   </header>
-  <p class="small">Stand: 22. Dezember 2026</p>
+  <p class="small">Stand: 25. Dezember 2026</p>
 
   <div class="card">
     <strong>Kurz gesagt:</strong> Deine Rezepte, Einkaufslisten und Pläne liegen auf deinem iPhone und in deiner eigenen iCloud – wir können sie nicht sehen.
@@ -23,7 +23,7 @@
 
   <div class="card" lang="en">
     <strong>In English – Rezeptkiste for ChatGPT and Claude:</strong>
-    When you link an AI assistant, our server (Google Cloud, Frankfurt, Germany) receives only the recipes the assistant saves at your request, the name of the assistant, the times it was linked and last used, and access tokens stored as hashes, all tied to a random installation ID. We do not receive your name, email address or the conversation.
+    When you link an AI assistant, our server (Google Cloud, Frankfurt, Germany) receives only the recipes, shopping-list items and meal-plan entries the assistant saves at your request, the name of the assistant, the times it was linked and last used, and access tokens stored as hashes, all tied to a random installation ID. We do not receive your name, email address or the conversation.
     <strong>Retention:</strong> a saved recipe is deleted from the server as soon as your app has fetched it, and after 90 days at the latest; pairing codes after 10 minutes; access tokens after 1 hour; the link itself after 180 days without use or immediately when you remove it in the app.
     <strong>Use beyond the core function:</strong> none. This data is used only to deliver the recipe to your app. It is not used for analytics, profiling, advertising or model training and is not shared with or sold to third parties. Separately, the iPhone app sends anonymous usage events (for example “recipe imported”) to TelemetryDeck in the EU; they contain no recipe content and can be switched off in the app's settings.
     <a href="#assistants-en">Full English summary</a>
@@ -103,11 +103,12 @@
   </ul>
 
   <h2>8. KI-Assistenten (ChatGPT, Claude)</h2>
-  <p>Du kannst einen KI-Assistenten wie ChatGPT oder Claude mit deiner Rezeptkiste verbinden, damit er auf deinen Wunsch Rezepte dort ablegt. Das ist freiwillig und geschieht nur, wenn du die Verbindung selbst einrichtest.</p>
+  <p>Du kannst einen KI-Assistenten wie ChatGPT oder Claude mit deiner Rezeptkiste verbinden, damit er auf deinen Wunsch Rezepte, Einträge für die Einkaufsliste und für den Wochenplan dort ablegt. Das ist freiwillig und geschieht nur, wenn du die Verbindung selbst einrichtest.</p>
   <ul>
     <li><strong>Verbinden:</strong> Die App zeigt dir einen Code, der zehn Minuten und nur einmal gilt. Du gibst ihn auf unserer Seite ein, die der Assistent öffnet. Wir speichern dazu den Namen des Assistenten, den Zeitpunkt der Verbindung und der letzten Nutzung sowie Zugangsschlüssel in nicht lesbarer Form (Hashwert), verknüpft mit der anonymen Kennung aus Abschnitt 3. Ein Passwort, dein Name oder deine E-Mail-Adresse werden nicht abgefragt.</li>
     <li><strong>Rezepte:</strong> Legt der Assistent ein Rezept ab, speichern wir Titel, Zutaten, Schritte, Portionen, Zeit, Quelle und Notiz auf unserem Server, bis deine App es abgeholt hat. Danach wird es dort gelöscht und liegt nur noch auf deinem Gerät und in deiner iCloud.</li>
-    <li><strong>Was der Assistent darf:</strong> nur Rezepte ablegen. Er kann deine Rezepte, Einkaufslisten und Pläne weder lesen noch ändern oder löschen.</li>
+    <li><strong>Einkaufsliste und Wochenplan:</strong> Setzt der Assistent etwas auf deine Einkaufsliste (die Einträge und, falls genannt, das zugehörige Rezept) oder plant ein Essen ein (Tag, Titel, Notiz), gilt dasselbe: Wir speichern es nur, bis deine App es abgeholt hat. Damit der Assistent diese Funktionen nur anbietet, wenn deine App sie versteht, merken wir uns, welche Arten von Einträgen deine App annimmt.</li>
+    <li><strong>Was der Assistent darf:</strong> nur etwas ablegen: Rezepte, Einträge für die Einkaufsliste und für den Wochenplan. Er kann deine Rezepte, Einkaufslisten und Pläne weder lesen noch ändern oder löschen.</li>
     <li><strong>Der Assistent selbst:</strong> Was du im Chat schreibst, verarbeitet der Anbieter des Assistenten (z. B. OpenAI oder Anthropic) nach seinen eigenen Datenschutzbestimmungen. Darauf haben wir keinen Einfluss.</li>
     <li><strong>Speicherort:</strong> Google Cloud Firestore in Frankfurt am Main (europe-west3).</li>
     <li><strong>Rechtsgrundlage:</strong> Erfüllung des Nutzungsvertrags, weil du die Funktion selbst einrichtest und auslöst (Art. 6 Abs. 1 lit. b DSGVO).</li>
@@ -120,10 +121,10 @@
   <h3 id="assistants-en">AI assistants (ChatGPT, Claude) – English summary</h3>
   <p>If you connect an AI assistant to Rezeptkiste, we process the following data on our server (Google Cloud Firestore, Frankfurt, Germany):</p>
   <ul>
-    <li><strong>What we collect:</strong> the recipes the assistant saves at your request (title, ingredients, steps, servings, time, source link, note); the name of the assistant, when it was linked and last used; access tokens, stored only as hashes. All of it is tied to a random installation ID. We do not collect your name, email address, password, location or the content of your conversation.</li>
+    <li><strong>What we collect:</strong> the recipes the assistant saves at your request (title, ingredients, steps, servings, time, source link, note); the shopping-list items it adds (the items and, if given, the recipe they are for) and the meal-plan entries it makes (day, title, note); which kinds of entries your app version can receive; the name of the assistant, when it was linked and last used; access tokens, stored only as hashes. All of it is tied to a random installation ID. We do not collect your name, email address, password, location or the content of your conversation.</li>
     <li><strong>Several devices:</strong> so that you link an assistant only once, the app stores a random key in your iCloud key-value storage. Your other devices with the same Apple ID read it and use the same link. Our server stores only a hash of that key and which installations belong together.</li>
-    <li><strong>Why:</strong> only to deliver the recipe to the app on your iPhone. No analytics on recipe content, no profiling, no advertising, no model training, no sharing with or sale to third parties.</li>
-    <li><strong>How long we keep it:</strong> a saved recipe is deleted from the server as soon as your app has fetched it, and after 90 days at the latest. Pairing codes expire after 10 minutes, access tokens after 1 hour, refresh tokens and the link itself after 180 days without use. Expired entries are removed every night. Server logs contain technical data only (time, type of request, errors) and no recipe content.</li>
+    <li><strong>Why:</strong> only to deliver the recipe, shopping-list items and meal-plan entries to the app on your iPhone. No analytics on recipe content, no profiling, no advertising, no model training, no sharing with or sale to third parties.</li>
+    <li><strong>How long we keep it:</strong> a saved recipe, shopping-list item or meal-plan entry is deleted from the server as soon as your app has fetched it, and after 90 days at the latest. Pairing codes expire after 10 minutes, access tokens after 1 hour, refresh tokens and the link itself after 180 days without use. Expired entries are removed every night. Server logs contain technical data only (time, type of request, errors) and no recipe content.</li>
     <li><strong>Your control:</strong> remove a link at any time in the app under Settings → “KI-Assistenten”; its tokens are deleted immediately. You can also ask us to delete everything by email: <a href="mailto:gregorpilz88@googlemail.com">gregorpilz88@googlemail.com</a>.</li>
     <li><strong>The assistant itself:</strong> what you write in the chat is processed by the assistant's provider (for example OpenAI or Anthropic) under its own privacy policy.</li>
   </ul>
